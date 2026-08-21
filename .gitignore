@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & outputs
+data/*.csv
+real_estate_anomaly_results.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
