@@ -15,7 +15,7 @@ Real estate listing platforms often contain data entry errors, outdated prices, 
 
 ## Results
 
-On a cleaned dataset of **24,732** listings, the ensemble flagged **666** listings (**~2.69%**) as anomalies. Anomalies were mainly associated with:
+On a cleaned dataset of **24,732** listings, the ensemble flagged **684** listings (**~2.77%**) as anomalies. Anomalies were mainly associated with:
 
 - Extremely high/low price per square meter
 - Unusual price ratio relative to the district median
@@ -51,16 +51,19 @@ A 2D PCA projection of the feature space showed the first two components explain
 
 ## Dataset
 
-The notebook expects a CSV file named `istanbul_apartment_prices_2026.csv` in the working directory (or update the path in the first data-loading cell), with columns including:
+This project uses the **Istanbul Apartment Prices 2026** dataset, which contains real estate listing information for apartments in Istanbul, with columns including:
 
 `listing_id`, `price`, `price_per_sqm`, `district`, `neighborhood`, `gross_sqm`, `net_sqm`, `rooms`, `halls`, `total_rooms`, `floor`, `total_floors`, `building_age`, `bathroom_count`, `is_in_complex`, `maintenance_fee`, `building_condition`, `heating_type`, `furnished`, `usage_status`, `credit_eligible`, `deed_status`, `exchange`.
 
-> The dataset is not included in this repository. Add your own CSV under `data/` (or the notebook's working directory) before running the notebook. If you're using a public source for this data, link it here.
+> The dataset is not included in this repository. Download the CSV file from Kaggle and place it in the project directory before running the notebook.
+The original dataset is available on Kaggle:
+
+**Dataset source:** [Istanbul Apartment Prices 2026 – Kaggle](https://www.kaggle.com/datasets/brahimenesulusoy/istanbul-apartment-prices-2026)
 
 ## Getting Started
 
 ```bash
-git clone https://github.com/<your-username>/istanbul-real-estate-anomaly-detection.git
+git clone https://github.com/evinozcelik/istanbul-real-estate-anomaly-detection.git
 cd istanbul-real-estate-anomaly-detection
 python -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
@@ -79,6 +82,3 @@ Running the full notebook produces `real_estate_anomaly_results.csv`, containing
 - scikit-learn (IsolationForest, LocalOutlierFactor, DBSCAN, PCA, preprocessing pipelines)
 - matplotlib, seaborn
 
-## License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
